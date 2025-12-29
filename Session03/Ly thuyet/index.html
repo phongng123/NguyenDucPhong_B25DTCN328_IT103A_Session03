@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Form : Để tạo biểu mẫu thao tác với các dữ liệu -->
+     <!-- method : get -->
+     <form action="" method="post">
+        <!-- Thẻ input : Tạo những ô người dùng nhập dữ liệu -->
+         <!-- type : Xác định kiểu dữ liệu người dùng nhập -->
+          <!-- Test : nhập chữ -->
+
+          <!-- Placeholder : dùng miêu tả hoặc ví dụ người dùng cần biết phải nhập gì -->
+        <div>
+            <!-- Label : thẻ nhãn dán -->
+             <!-- Required : bắt buộc người dùng nhập dữ liệu vào ô input đó -->
+              <!-- Readonly : chỉ đọc -->
+               <!-- Value : xét dữ liệu cho ô input -->
+             <label for="email">Tên người dùng: </label>
+            <input 
+                type="text" 
+                placeholder="Nhập tên người dùng" 
+                maxlength="10" 
+                minlength="2" 
+                name="userName" 
+                required
+                />
+        </div>
+        <br>
+        <!-- Number : nhập số -->
+        <div>Tuổi: <input type="number" name="age"></div>
+        <br>
+        <!-- Email : nhập gmail -->
+        <div>Email: <input type="email" id="email" name="email"></div>
+        <br>
+        <!-- Color : nhập màu -->
+        <div>Chọn màu yêu thích: <input type="color" name="color"></div>
+        <br>
+        <!-- Date : nhập ngày tháng năm -->
+        <div>Ngày tháng năm sinh: <input type="date"></div>
+        <br>
+        <!-- Password : nhập mật khẩu -->
+        <div>Mật khẩu: <input type="password"></div>
+        <br>
+        <!-- Range : nhập rank -->
+        <div>Kéo thả: <input type="range"></div>
+        <!-- Textarea : hệt như input nhưng nó có thêm nhiều dòng : dùng để nhập bài đoạn -->
+         <div><textarea name="" id="" rows="15" placeholder="Nhập miêu tả"></textarea></div>
+         <!-- Radio : chọn lựa chọn - chỉ được chọn 1 lựa chọn -->
+         <div>
+            <label for="nam">Nam</label>
+            <input type="radio" id="nam" name="gioitinh" value="nam">
+            <label for="nữ">Nữ</label>
+            <input type="radio" id="nữ" name="gioitinh" value="nữ">
+         </div>
+         <!-- Checkbox : chọn lựa chọn - được chọn nhiều lựa chọn -->
+          <div>
+            <label for="nam">Nam</label>
+            <input type="checkbox" id="namcheckbox" name="gioitinh" value="nam">
+            <label for="nữ">Nữ</label>
+            <input type="checkbox" id="nữcheckbox" name="gioitinh" value="nữ">
+          </div>
+        <button type="submit">submit</button>
+     </form>
+</body>
+</html>
